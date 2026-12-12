@@ -1,128 +1,63 @@
-# Arabic Restaurant Complaints Classifier
+# Parallel Hyperparameter Optimization for an Arabic Complaint Classifier
 
-Classify Arabic restaurant complaints into 8 actionable categories. Saudi-Gulf dialect specialization, 95% test accuracy.
+ARTI 503 Parallel Architecture and Programming, Term 1 2026-2027
+Imam Abdulrahman Bin Faisal University, CCSIT
+Instructor: Dr. Rabab Alkhalifa
+Group 9AF2 (leader: Maryam Alghamdi)
 
-## Categories
+This repository measures how much parallel execution shortens the hyperparameter search of an Arabic restaurant-complaint classifier. It compares a sequential search over 8 configurations with a parallel version, and studies the race conditions that appear when workers share results.
 
-| ID | Arabic | English |
-|----|--------|---------|
-| 0 | التوصيل | Delivery |
-| 1 | السعر والقيمة | Price / value |
-| 2 | النظافة | Cleanliness |
-| 3 | جودة الطعام | Food quality |
-| 4 | خدمة الموظفين | Staff service |
-| 5 | دقة الطلب | Order accuracy |
-| 6 | عامة | General |
-| 7 | وقت الانتظار | Wait time |
+## Credit
 
-## Performance
+The classifier code in `src/` is the open-source **NLP-complaints-system** by Feras Madkhali and Lana Albogami (MIT licence):
+https://github.com/FerasMad/NLP-complaints-system
 
-| Metric | Value |
-|---|---:|
-| Accuracy | **95.05%** |
-| Macro F1 | 92.03% |
-| Min class F1 | 84.84% |
+It was not written by our group. We reuse `train_one()` from `src/run_bakeoff.py` without changing it, and add only the files listed below.
 
-Held-out test set, 13,986 real reviews. Every class ≥80% F1.
+## Our files
 
-## Architecture
+| File | Stage | Purpose |
+|---|---|---|
+| `make_synthetic_data.py` | Stage 1 | Generates a seeded synthetic dataset (6,000 train / 1,000 validation rows, 8 categories), because the real data are not in the public repository |
+| `benchmark_sequential.py` | Stage 1 | Sequential benchmark: runs the configurations one after another and times training and testing only |
+| `PCA_Code.py` | Assignment 2 | Race-condition experiments (shared counter and best score, shared results CSV, shared output folders) with lock, synchronized value, reduction and unique-folder versions |
+| `benchmark_parallel.py` | Stage 3 | Parallel benchmark (to be added) |
 
-```
-   ~98K Arabic complaints (production + Saudi delivery apps)
-                        │
-                        ▼
-            ┌──────────────────────────┐
-            │  Data pipeline   src/    │
-            │  scrape · clean ·        │
-            │  augment · split         │
-            └────────────┬─────────────┘
-                         │
-                         ▼
-            ┌──────────────────────────┐
-            │  Bake-off       src/     │
-            │  CAMeLBERT-mix · MARBERT │
-            │  AraBERTv02 · XLM-R      │
-            └────────────┬─────────────┘
-                         │
-                         ▼
-            ┌──────────────────────────┐
-            │  4-model ensemble        │
-            │  uniform softmax avg     │
-            │  + temperature scaling   │
-            │  models/ensemble_final/  │
-            └────────────┬─────────────┘
-                         │
-                         ▼
-            ┌──────────────────────────┐
-            │  Inference     app/      │
-            │  EnsembleClassifier      │
-            └────────────┬─────────────┘
-                         │
-            ┌────────────┼────────────┐
-            ▼            ▼            ▼
-        FastAPI      Gradio        Colab
-        app/api.py   hf_space/     notebooks/
-```
+## Hyperparameter grid
 
-`src/` is the offline pipeline (data + training + eval). `app/` is the runtime (loads the ensemble, exposes `predict`). `hf_space/` is the live demo. `notebooks/colab_demo.ipynb` runs the model on free-tier Colab.
+| # | Model | Learning rate | Batch size |
+|---|---|---|---|
+| 1 | CAMeLBERT-mix | 2e-5 | 16 |
+| 2 | CAMeLBERT-mix | 3e-5 | 16 |
+| 3 | CAMeLBERT-mix | 2e-5 | 32 |
+| 4 | CAMeLBERT-mix | 3e-5 | 32 |
+| 5 | MARBERT | 2e-5 | 16 |
+| 6 | MARBERT | 3e-5 | 16 |
+| 7 | AraBERTv02 | 2e-5 | 16 |
+| 8 | AraBERTv02 | 3e-5 | 16 |
 
-## Quick start
+## How to run
 
-No GPU? Open the [Colab notebook](notebooks/colab_demo.ipynb) — [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/FerasMad/NLP-complaints-system/blob/main/notebooks/colab_demo.ipynb) — runs on the free tier.
-
-Local install:
+Run everything from the repository root (next to the `src` folder).
 
 ```bash
-py -m venv .venv
-.venv/Scripts/python -m pip install -e .
+pip install psutil torch transformers datasets scikit-learn pandas numpy accelerate matplotlib
+
+# 1. create the synthetic data
+python make_synthetic_data.py
+
+# 2. sequential benchmark (writes results_<name>.json)
+python benchmark_sequential.py <your-name>
+
+# 3. race-condition experiments (writes results_race_<name>.json and scaling_<name>.png)
+python PCA_Code.py <your-name>
 ```
 
-```python
-from app.ensemble_inference import EnsembleClassifier
+## Notes
 
-clf = EnsembleClassifier("models/ensemble_final/config.json")
-result = clf.predict("الاكل بايخ ومالح")
-print(result.category, result.confidence)
-# جودة الطعام 0.99
-```
-
-REST API:
-
-```bash
-.venv/Scripts/python -m uvicorn app.api:app --port 8000
-curl -X POST http://localhost:8000/predict -H 'Content-Type: application/json' -d '{"text": "الاكل بايخ"}'
-```
-
-Gradio (local + public *.gradio.live URL):
-
-```bash
-SHARE=true .venv/Scripts/python -m app.space_app
-```
-
-## Model
-
-4-model ensemble of fine-tuned Arabic BERTs (CAMeLBERT-mix × 2 seeds, MARBERT, AraBERTv02). Uniform softmax average. Manifest: [`models/ensemble_final/config.json`](models/ensemble_final/config.json). Lighter single-model variant (~440 MB, ~94.86% acc): [`models/single_final/config.json`](models/single_final/config.json).
-
-## Layout
-
-```
-app/        API + Gradio + EnsembleClassifier
-src/        data + training + eval scripts
-tests/      pytest suite
-models/     ensemble manifest + label map
-hf_space/   HuggingFace Spaces deploy bundle
-scripts/    launch + upload helpers
-notebooks/  Colab demo + team notebooks
-```
+- The benchmark data are synthetic, so the timings describe the computational cost of the pipeline, not model accuracy.
+- `PCA_Code.py` uses a lightweight CPU-bound stand-in instead of BERT training; its timings describe synchronization behaviour only.
 
 ## Team
 
-Feras (lead, evaluation), Lana (text cleaning), Khowla (labeling/splitting), Rima + Mohammed (model training), Meshal (deployment).
-
-## License
-
-[MIT](LICENSE). Upstream model licenses in [NOTICES](NOTICES).
-
-## Live demo
-
-https://huggingface.co/spaces/FerasMad/arabic-complaints-classifier
+Fadak Alqassab, Najaf Alsabia, Hawra Al-Yousif, Rawaa AlHassoon, Batool Aldauwagh, Nout Alswayel, Sarah Alamoudi, Kawthar Althunayan, Maryam Alghamdi, Aalya Almusabeh
