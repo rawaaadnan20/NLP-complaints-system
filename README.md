@@ -67,7 +67,7 @@ python plot_parallel.py results_parallel_<name1>.json results_parallel_<name2>.j
 
 - The benchmark data are synthetic, so the timings describe the computational cost of the pipeline, not model accuracy.
 - `PCA_Code.py` uses a lightweight CPU-bound stand-in instead of BERT training; its timings describe synchronization behaviour only.
-- `benchmark_parallel.py` does not force a device, so on Apple Silicon the Hugging Face Trainer may use the MPS accelerator. The machines are therefore compared by speed-up and efficiency, not by absolute time. Each process uses one PyTorch thread and needs about 2 GB of RAM.
+- Both machines trained on the CPU only (no GPU or Apple MPS). The ARM laptop was about seven times faster in absolute time, so the machines are compared by speed-up and efficiency. Each process uses one PyTorch thread and needs about 2 GB of RAM.
 
 ## Results (8 configurations, 5% of the data)
 
