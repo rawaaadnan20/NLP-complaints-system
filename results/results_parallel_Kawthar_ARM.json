@@ -1,0 +1,3859 @@
+{
+  "member": "Kawthar_ARM",
+  "correctness": {
+    "available": true,
+    "sequential_file": "/Users/kawth/stage3-arm/results_Kawthar_ARM.json",
+    "all_checks_passed": true,
+    "checks": [
+      {
+        "n_configs": 2,
+        "train_fraction": 0.05,
+        "workers": 1,
+        "repeat": 1,
+        "same_best_configuration": true,
+        "same_all_macro_f1": true,
+        "correct": true,
+        "sequential_best_config_index": 1,
+        "parallel_best_config_index": 1,
+        "f1_differences": []
+      },
+      {
+        "n_configs": 2,
+        "train_fraction": 0.05,
+        "workers": 1,
+        "repeat": 2,
+        "same_best_configuration": true,
+        "same_all_macro_f1": true,
+        "correct": true,
+        "sequential_best_config_index": 1,
+        "parallel_best_config_index": 1,
+        "f1_differences": []
+      },
+      {
+        "n_configs": 2,
+        "train_fraction": 0.05,
+        "workers": 2,
+        "repeat": 1,
+        "same_best_configuration": true,
+        "same_all_macro_f1": true,
+        "correct": true,
+        "sequential_best_config_index": 1,
+        "parallel_best_config_index": 1,
+        "f1_differences": []
+      },
+      {
+        "n_configs": 2,
+        "train_fraction": 0.05,
+        "workers": 2,
+        "repeat": 2,
+        "same_best_configuration": true,
+        "same_all_macro_f1": true,
+        "correct": true,
+        "sequential_best_config_index": 1,
+        "parallel_best_config_index": 1,
+        "f1_differences": []
+      },
+      {
+        "n_configs": 2,
+        "train_fraction": 0.05,
+        "workers": 4,
+        "repeat": 1,
+        "same_best_configuration": true,
+        "same_all_macro_f1": true,
+        "correct": true,
+        "sequential_best_config_index": 1,
+        "parallel_best_config_index": 1,
+        "f1_differences": []
+      },
+      {
+        "n_configs": 2,
+        "train_fraction": 0.05,
+        "workers": 4,
+        "repeat": 2,
+        "same_best_configuration": true,
+        "same_all_macro_f1": true,
+        "correct": true,
+        "sequential_best_config_index": 1,
+        "parallel_best_config_index": 1,
+        "f1_differences": []
+      },
+      {
+        "n_configs": 4,
+        "train_fraction": 0.05,
+        "workers": 1,
+        "repeat": 1,
+        "same_best_configuration": true,
+        "same_all_macro_f1": true,
+        "correct": true,
+        "sequential_best_config_index": 3,
+        "parallel_best_config_index": 3,
+        "f1_differences": []
+      },
+      {
+        "n_configs": 4,
+        "train_fraction": 0.05,
+        "workers": 1,
+        "repeat": 2,
+        "same_best_configuration": true,
+        "same_all_macro_f1": true,
+        "correct": true,
+        "sequential_best_config_index": 3,
+        "parallel_best_config_index": 3,
+        "f1_differences": []
+      },
+      {
+        "n_configs": 4,
+        "train_fraction": 0.05,
+        "workers": 2,
+        "repeat": 1,
+        "same_best_configuration": true,
+        "same_all_macro_f1": true,
+        "correct": true,
+        "sequential_best_config_index": 3,
+        "parallel_best_config_index": 3,
+        "f1_differences": []
+      },
+      {
+        "n_configs": 4,
+        "train_fraction": 0.05,
+        "workers": 2,
+        "repeat": 2,
+        "same_best_configuration": true,
+        "same_all_macro_f1": true,
+        "correct": true,
+        "sequential_best_config_index": 3,
+        "parallel_best_config_index": 3,
+        "f1_differences": []
+      },
+      {
+        "n_configs": 4,
+        "train_fraction": 0.05,
+        "workers": 4,
+        "repeat": 1,
+        "same_best_configuration": true,
+        "same_all_macro_f1": true,
+        "correct": true,
+        "sequential_best_config_index": 3,
+        "parallel_best_config_index": 3,
+        "f1_differences": []
+      },
+      {
+        "n_configs": 4,
+        "train_fraction": 0.05,
+        "workers": 4,
+        "repeat": 2,
+        "same_best_configuration": true,
+        "same_all_macro_f1": true,
+        "correct": true,
+        "sequential_best_config_index": 3,
+        "parallel_best_config_index": 3,
+        "f1_differences": []
+      },
+      {
+        "n_configs": 8,
+        "train_fraction": 0.05,
+        "workers": 1,
+        "repeat": 1,
+        "same_best_configuration": true,
+        "same_all_macro_f1": true,
+        "correct": true,
+        "sequential_best_config_index": 5,
+        "parallel_best_config_index": 5,
+        "f1_differences": []
+      },
+      {
+        "n_configs": 8,
+        "train_fraction": 0.05,
+        "workers": 1,
+        "repeat": 2,
+        "same_best_configuration": true,
+        "same_all_macro_f1": true,
+        "correct": true,
+        "sequential_best_config_index": 5,
+        "parallel_best_config_index": 5,
+        "f1_differences": []
+      },
+      {
+        "n_configs": 8,
+        "train_fraction": 0.05,
+        "workers": 2,
+        "repeat": 1,
+        "same_best_configuration": true,
+        "same_all_macro_f1": true,
+        "correct": true,
+        "sequential_best_config_index": 5,
+        "parallel_best_config_index": 5,
+        "f1_differences": []
+      },
+      {
+        "n_configs": 8,
+        "train_fraction": 0.05,
+        "workers": 2,
+        "repeat": 2,
+        "same_best_configuration": true,
+        "same_all_macro_f1": true,
+        "correct": true,
+        "sequential_best_config_index": 5,
+        "parallel_best_config_index": 5,
+        "f1_differences": []
+      },
+      {
+        "n_configs": 8,
+        "train_fraction": 0.05,
+        "workers": 4,
+        "repeat": 1,
+        "same_best_configuration": true,
+        "same_all_macro_f1": true,
+        "correct": true,
+        "sequential_best_config_index": 5,
+        "parallel_best_config_index": 5,
+        "f1_differences": []
+      },
+      {
+        "n_configs": 8,
+        "train_fraction": 0.05,
+        "workers": 4,
+        "repeat": 2,
+        "same_best_configuration": true,
+        "same_all_macro_f1": true,
+        "correct": true,
+        "sequential_best_config_index": 5,
+        "parallel_best_config_index": 5,
+        "f1_differences": []
+      },
+      {
+        "n_configs": 2,
+        "train_fraction": 0.1,
+        "workers": 1,
+        "repeat": 1,
+        "same_best_configuration": true,
+        "same_all_macro_f1": true,
+        "correct": true,
+        "sequential_best_config_index": 1,
+        "parallel_best_config_index": 1,
+        "f1_differences": []
+      },
+      {
+        "n_configs": 2,
+        "train_fraction": 0.1,
+        "workers": 1,
+        "repeat": 2,
+        "same_best_configuration": true,
+        "same_all_macro_f1": true,
+        "correct": true,
+        "sequential_best_config_index": 1,
+        "parallel_best_config_index": 1,
+        "f1_differences": []
+      },
+      {
+        "n_configs": 2,
+        "train_fraction": 0.1,
+        "workers": 2,
+        "repeat": 1,
+        "same_best_configuration": true,
+        "same_all_macro_f1": true,
+        "correct": true,
+        "sequential_best_config_index": 1,
+        "parallel_best_config_index": 1,
+        "f1_differences": []
+      },
+      {
+        "n_configs": 2,
+        "train_fraction": 0.1,
+        "workers": 2,
+        "repeat": 2,
+        "same_best_configuration": true,
+        "same_all_macro_f1": true,
+        "correct": true,
+        "sequential_best_config_index": 1,
+        "parallel_best_config_index": 1,
+        "f1_differences": []
+      },
+      {
+        "n_configs": 2,
+        "train_fraction": 0.1,
+        "workers": 4,
+        "repeat": 1,
+        "same_best_configuration": true,
+        "same_all_macro_f1": true,
+        "correct": true,
+        "sequential_best_config_index": 1,
+        "parallel_best_config_index": 1,
+        "f1_differences": []
+      },
+      {
+        "n_configs": 2,
+        "train_fraction": 0.1,
+        "workers": 4,
+        "repeat": 2,
+        "same_best_configuration": true,
+        "same_all_macro_f1": true,
+        "correct": true,
+        "sequential_best_config_index": 1,
+        "parallel_best_config_index": 1,
+        "f1_differences": []
+      },
+      {
+        "n_configs": 4,
+        "train_fraction": 0.1,
+        "workers": 1,
+        "repeat": 1,
+        "same_best_configuration": true,
+        "same_all_macro_f1": true,
+        "correct": true,
+        "sequential_best_config_index": 1,
+        "parallel_best_config_index": 1,
+        "f1_differences": []
+      },
+      {
+        "n_configs": 4,
+        "train_fraction": 0.1,
+        "workers": 1,
+        "repeat": 2,
+        "same_best_configuration": true,
+        "same_all_macro_f1": true,
+        "correct": true,
+        "sequential_best_config_index": 1,
+        "parallel_best_config_index": 1,
+        "f1_differences": []
+      },
+      {
+        "n_configs": 4,
+        "train_fraction": 0.1,
+        "workers": 2,
+        "repeat": 1,
+        "same_best_configuration": true,
+        "same_all_macro_f1": true,
+        "correct": true,
+        "sequential_best_config_index": 1,
+        "parallel_best_config_index": 1,
+        "f1_differences": []
+      },
+      {
+        "n_configs": 4,
+        "train_fraction": 0.1,
+        "workers": 2,
+        "repeat": 2,
+        "same_best_configuration": true,
+        "same_all_macro_f1": true,
+        "correct": true,
+        "sequential_best_config_index": 1,
+        "parallel_best_config_index": 1,
+        "f1_differences": []
+      },
+      {
+        "n_configs": 4,
+        "train_fraction": 0.1,
+        "workers": 4,
+        "repeat": 1,
+        "same_best_configuration": true,
+        "same_all_macro_f1": true,
+        "correct": true,
+        "sequential_best_config_index": 1,
+        "parallel_best_config_index": 1,
+        "f1_differences": []
+      },
+      {
+        "n_configs": 4,
+        "train_fraction": 0.1,
+        "workers": 4,
+        "repeat": 2,
+        "same_best_configuration": true,
+        "same_all_macro_f1": true,
+        "correct": true,
+        "sequential_best_config_index": 1,
+        "parallel_best_config_index": 1,
+        "f1_differences": []
+      },
+      {
+        "n_configs": 8,
+        "train_fraction": 0.1,
+        "workers": 1,
+        "repeat": 1,
+        "same_best_configuration": true,
+        "same_all_macro_f1": true,
+        "correct": true,
+        "sequential_best_config_index": 5,
+        "parallel_best_config_index": 5,
+        "f1_differences": []
+      },
+      {
+        "n_configs": 8,
+        "train_fraction": 0.1,
+        "workers": 1,
+        "repeat": 2,
+        "same_best_configuration": true,
+        "same_all_macro_f1": true,
+        "correct": true,
+        "sequential_best_config_index": 5,
+        "parallel_best_config_index": 5,
+        "f1_differences": []
+      },
+      {
+        "n_configs": 8,
+        "train_fraction": 0.1,
+        "workers": 2,
+        "repeat": 1,
+        "same_best_configuration": true,
+        "same_all_macro_f1": true,
+        "correct": true,
+        "sequential_best_config_index": 5,
+        "parallel_best_config_index": 5,
+        "f1_differences": []
+      },
+      {
+        "n_configs": 8,
+        "train_fraction": 0.1,
+        "workers": 2,
+        "repeat": 2,
+        "same_best_configuration": true,
+        "same_all_macro_f1": true,
+        "correct": true,
+        "sequential_best_config_index": 5,
+        "parallel_best_config_index": 5,
+        "f1_differences": []
+      },
+      {
+        "n_configs": 8,
+        "train_fraction": 0.1,
+        "workers": 4,
+        "repeat": 1,
+        "same_best_configuration": true,
+        "same_all_macro_f1": true,
+        "correct": true,
+        "sequential_best_config_index": 5,
+        "parallel_best_config_index": 5,
+        "f1_differences": []
+      },
+      {
+        "n_configs": 8,
+        "train_fraction": 0.1,
+        "workers": 4,
+        "repeat": 2,
+        "same_best_configuration": true,
+        "same_all_macro_f1": true,
+        "correct": true,
+        "sequential_best_config_index": 5,
+        "parallel_best_config_index": 5,
+        "f1_differences": []
+      }
+    ]
+  },
+  "hardware": {
+    "cpu": "arm",
+    "machine": "arm64",
+    "physical_cores": 10,
+    "logical_cores": 10,
+    "ram_gb": 17.2,
+    "os": "macOS-27.0.1-arm64-arm-64bit",
+    "python": "3.12.9",
+    "torch": "2.15.0",
+    "cuda_available": false,
+    "gpu": "none",
+    "device_note": "No CUDA GPU detected; Trainer will normally use CPU or supported accelerator configured by run_bakeoff.py"
+  },
+  "settings": {
+    "repeats": 2,
+    "n_configs_list": [
+      2,
+      4,
+      8
+    ],
+    "train_fractions": [
+      0.05,
+      0.1
+    ],
+    "workers_list": [
+      1,
+      2,
+      4
+    ],
+    "epochs": 1,
+    "seed": 42
+  },
+  "timing_policy": "Per-wave elapsed span from earliest trainer.train() start to latest trainer.predict() end; data/model preparation is excluded. Per-config train_s and test_s are also recorded.",
+  "results": [
+    {
+      "n_configs": 2,
+      "train_fraction": 0.05,
+      "workers": 1,
+      "mean_parallel_s": 136.26,
+      "std_parallel_s": 0.68,
+      "runs": [
+        {
+          "n_configs": 2,
+          "train_fraction": 0.05,
+          "workers": 1,
+          "repeat": 1,
+          "parallel_s": 136.95,
+          "sum_config_train_test_s": 136.95,
+          "wave_times_s": [
+            69.35,
+            67.61
+          ],
+          "per_config": [
+            {
+              "config_index": 0,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.3219002004763946,
+              "train_s": 46.49121320899576,
+              "test_s": 22.854770083911717,
+              "seconds": 69.34598329290748,
+              "worker_start": 534225.932746666,
+              "worker_end": 534295.278738416,
+              "repeat": 1,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 1,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.3505041736812547,
+              "train_s": 45.661431165994145,
+              "test_s": 21.945675708004273,
+              "seconds": 67.60710687399842,
+              "worker_start": 534300.036371625,
+              "worker_end": 534367.643488166,
+              "repeat": 1,
+              "train_fraction": 0.05
+            }
+          ]
+        },
+        {
+          "n_configs": 2,
+          "train_fraction": 0.05,
+          "workers": 1,
+          "repeat": 2,
+          "parallel_s": 135.58,
+          "sum_config_train_test_s": 135.58,
+          "wave_times_s": [
+            67.76,
+            67.83
+          ],
+          "per_config": [
+            {
+              "config_index": 0,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.3219002004763946,
+              "train_s": 45.70613266702276,
+              "test_s": 22.051525666029193,
+              "seconds": 67.75765833305195,
+              "worker_start": 534372.383885916,
+              "worker_end": 534440.141554416,
+              "repeat": 2,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 1,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.3505041736812547,
+              "train_s": 45.77532012492884,
+              "test_s": 22.0513224999886,
+              "seconds": 67.82664262491744,
+              "worker_start": 534444.920592208,
+              "worker_end": 534512.747242958,
+              "repeat": 2,
+              "train_fraction": 0.05
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n_configs": 2,
+      "train_fraction": 0.05,
+      "workers": 2,
+      "mean_parallel_s": 85.41,
+      "std_parallel_s": 0.89,
+      "runs": [
+        {
+          "n_configs": 2,
+          "train_fraction": 0.05,
+          "workers": 2,
+          "repeat": 1,
+          "parallel_s": 86.3,
+          "sum_config_train_test_s": 171.51,
+          "wave_times_s": [
+            86.3
+          ],
+          "per_config": [
+            {
+              "config_index": 0,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.3219002004763946,
+              "train_s": 59.141325125005096,
+              "test_s": 26.06877708400134,
+              "seconds": 85.21010220900644,
+              "worker_start": 534517.631955375,
+              "worker_end": 534602.842079125,
+              "repeat": 1,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 1,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.3505041736812547,
+              "train_s": 57.13944995799102,
+              "test_s": 29.15693162509706,
+              "seconds": 86.29638158308808,
+              "worker_start": 534517.631970958,
+              "worker_end": 534603.928370625,
+              "repeat": 1,
+              "train_fraction": 0.05
+            }
+          ]
+        },
+        {
+          "n_configs": 2,
+          "train_fraction": 0.05,
+          "workers": 2,
+          "repeat": 2,
+          "parallel_s": 84.51,
+          "sum_config_train_test_s": 167.27,
+          "wave_times_s": [
+            84.51
+          ],
+          "per_config": [
+            {
+              "config_index": 0,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.3219002004763946,
+              "train_s": 55.1360553749837,
+              "test_s": 27.617705791955814,
+              "seconds": 82.75376116693951,
+              "worker_start": 534608.897483958,
+              "worker_end": 534691.651263083,
+              "repeat": 2,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 1,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.3505041736812547,
+              "train_s": 57.78376541601028,
+              "test_s": 26.73088366596494,
+              "seconds": 84.51464908197522,
+              "worker_start": 534608.897476625,
+              "worker_end": 534693.412142125,
+              "repeat": 2,
+              "train_fraction": 0.05
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n_configs": 2,
+      "train_fraction": 0.05,
+      "workers": 4,
+      "mean_parallel_s": 84.64,
+      "std_parallel_s": 0.54,
+      "runs": [
+        {
+          "n_configs": 2,
+          "train_fraction": 0.05,
+          "workers": 4,
+          "repeat": 1,
+          "parallel_s": 84.1,
+          "sum_config_train_test_s": 167.68,
+          "wave_times_s": [
+            84.1
+          ],
+          "per_config": [
+            {
+              "config_index": 0,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.3219002004763946,
+              "train_s": 56.872368457959965,
+              "test_s": 27.226317249936983,
+              "seconds": 84.09868570789695,
+              "worker_start": 534698.519945833,
+              "worker_end": 534782.618650583,
+              "repeat": 1,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 1,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.3505041736812547,
+              "train_s": 54.89854979107622,
+              "test_s": 28.68705150007736,
+              "seconds": 83.58560129115358,
+              "worker_start": 534698.5199775,
+              "worker_end": 534782.105589875,
+              "repeat": 1,
+              "train_fraction": 0.05
+            }
+          ]
+        },
+        {
+          "n_configs": 2,
+          "train_fraction": 0.05,
+          "workers": 4,
+          "repeat": 2,
+          "parallel_s": 85.18,
+          "sum_config_train_test_s": 169.68,
+          "wave_times_s": [
+            85.18
+          ],
+          "per_config": [
+            {
+              "config_index": 0,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.3219002004763946,
+              "train_s": 55.85167195799295,
+              "test_s": 28.64722691697534,
+              "seconds": 84.49889887496829,
+              "worker_start": 534787.649318333,
+              "worker_end": 534872.148226541,
+              "repeat": 2,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 1,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.3505041736812547,
+              "train_s": 57.70916008390486,
+              "test_s": 27.47081116703339,
+              "seconds": 85.17997125093825,
+              "worker_start": 534787.649298666,
+              "worker_end": 534872.829287291,
+              "repeat": 2,
+              "train_fraction": 0.05
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n_configs": 4,
+      "train_fraction": 0.05,
+      "workers": 1,
+      "mean_parallel_s": 275.76,
+      "std_parallel_s": 1.24,
+      "runs": [
+        {
+          "n_configs": 4,
+          "train_fraction": 0.05,
+          "workers": 1,
+          "repeat": 1,
+          "parallel_s": 277.0,
+          "sum_config_train_test_s": 277.0,
+          "wave_times_s": [
+            68.32,
+            71.48,
+            68.68,
+            68.52
+          ],
+          "per_config": [
+            {
+              "config_index": 0,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.3219002004763946,
+              "train_s": 46.17347566597164,
+              "test_s": 22.14160220802296,
+              "seconds": 68.3150778739946,
+              "worker_start": 534877.79167375,
+              "worker_end": 534946.10676375,
+              "repeat": 1,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 1,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.3505041736812547,
+              "train_s": 48.55702162499074,
+              "test_s": 22.92718545801472,
+              "seconds": 71.48420708300546,
+              "worker_start": 534950.872560208,
+              "worker_end": 535022.356786458,
+              "repeat": 1,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 2,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.3381299153174916,
+              "train_s": 46.50900850002654,
+              "test_s": 22.173243458964862,
+              "seconds": 68.6822519589914,
+              "worker_start": 535029.421320958,
+              "worker_end": 535098.103585125,
+              "repeat": 1,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 3,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.4260075298756943,
+              "train_s": 46.39648108300753,
+              "test_s": 22.12680637498852,
+              "seconds": 68.52328745799605,
+              "worker_start": 535103.961390833,
+              "worker_end": 535172.484687208,
+              "repeat": 1,
+              "train_fraction": 0.05
+            }
+          ]
+        },
+        {
+          "n_configs": 4,
+          "train_fraction": 0.05,
+          "workers": 1,
+          "repeat": 2,
+          "parallel_s": 274.52,
+          "sum_config_train_test_s": 274.52,
+          "wave_times_s": [
+            68.11,
+            69.43,
+            68.55,
+            68.43
+          ],
+          "per_config": [
+            {
+              "config_index": 0,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.3219002004763946,
+              "train_s": 46.059174208086915,
+              "test_s": 22.050293707987294,
+              "seconds": 68.10946791607421,
+              "worker_start": 535177.154513708,
+              "worker_end": 535245.263991916,
+              "repeat": 2,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 1,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.3505041736812547,
+              "train_s": 46.358918000012636,
+              "test_s": 23.07523483305704,
+              "seconds": 69.43415283306967,
+              "worker_start": 535250.032149041,
+              "worker_end": 535319.466319666,
+              "repeat": 2,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 2,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.3381299153174916,
+              "train_s": 46.41503895795904,
+              "test_s": 22.130563249927945,
+              "seconds": 68.54560220788699,
+              "worker_start": 535324.283736708,
+              "worker_end": 535392.82934875,
+              "repeat": 2,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 3,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.4260075298756943,
+              "train_s": 46.31538029096555,
+              "test_s": 22.111060542054474,
+              "seconds": 68.42644083302002,
+              "worker_start": 535397.541819375,
+              "worker_end": 535465.968269791,
+              "repeat": 2,
+              "train_fraction": 0.05
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n_configs": 4,
+      "train_fraction": 0.05,
+      "workers": 2,
+      "mean_parallel_s": 170.59,
+      "std_parallel_s": 2.0,
+      "runs": [
+        {
+          "n_configs": 4,
+          "train_fraction": 0.05,
+          "workers": 2,
+          "repeat": 1,
+          "parallel_s": 172.59,
+          "sum_config_train_test_s": 344.14,
+          "wave_times_s": [
+            86.56,
+            86.03
+          ],
+          "per_config": [
+            {
+              "config_index": 0,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.3219002004763946,
+              "train_s": 59.30128237500321,
+              "test_s": 27.262470290996134,
+              "seconds": 86.56375266599935,
+              "worker_start": 535470.942216666,
+              "worker_end": 535557.505991708,
+              "repeat": 1,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 1,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.3505041736812547,
+              "train_s": 57.37908108299598,
+              "test_s": 28.48437904205639,
+              "seconds": 85.86346012505237,
+              "worker_start": 535470.942903125,
+              "worker_end": 535556.806380208,
+              "repeat": 1,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 2,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.3381299153174916,
+              "train_s": 58.8382279999787,
+              "test_s": 27.190457916003652,
+              "seconds": 86.02868591598235,
+              "worker_start": 535562.537125875,
+              "worker_end": 535648.565827791,
+              "repeat": 1,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 3,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.4260075298756943,
+              "train_s": 57.034384875092655,
+              "test_s": 28.65074025001377,
+              "seconds": 85.68512512510642,
+              "worker_start": 535562.537087541,
+              "worker_end": 535648.222224583,
+              "repeat": 1,
+              "train_fraction": 0.05
+            }
+          ]
+        },
+        {
+          "n_configs": 4,
+          "train_fraction": 0.05,
+          "workers": 2,
+          "repeat": 2,
+          "parallel_s": 168.59,
+          "sum_config_train_test_s": 333.88,
+          "wave_times_s": [
+            84.9,
+            83.69
+          ],
+          "per_config": [
+            {
+              "config_index": 0,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.3219002004763946,
+              "train_s": 57.66112537495792,
+              "test_s": 27.24172987509519,
+              "seconds": 84.90285525005311,
+              "worker_start": 535653.532983916,
+              "worker_end": 535738.435860208,
+              "repeat": 2,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 1,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.3505041736812547,
+              "train_s": 55.74078750004992,
+              "test_s": 28.408356917090714,
+              "seconds": 84.14914441714063,
+              "worker_start": 535653.532996333,
+              "worker_end": 535737.682155416,
+              "repeat": 2,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 2,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.3381299153174916,
+              "train_s": 57.751625832985155,
+              "test_s": 25.935731207951903,
+              "seconds": 83.68735704093706,
+              "worker_start": 535743.44043475,
+              "worker_end": 535827.127805666,
+              "repeat": 2,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 3,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.4260075298756943,
+              "train_s": 54.285153958946466,
+              "test_s": 26.85565195896197,
+              "seconds": 81.14080591790844,
+              "worker_start": 535743.440458541,
+              "worker_end": 535824.5812825,
+              "repeat": 2,
+              "train_fraction": 0.05
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n_configs": 4,
+      "train_fraction": 0.05,
+      "workers": 4,
+      "mean_parallel_s": 121.23,
+      "std_parallel_s": 0.89,
+      "runs": [
+        {
+          "n_configs": 4,
+          "train_fraction": 0.05,
+          "workers": 4,
+          "repeat": 1,
+          "parallel_s": 120.34,
+          "sum_config_train_test_s": 470.7,
+          "wave_times_s": [
+            120.34
+          ],
+          "per_config": [
+            {
+              "config_index": 0,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.3219002004763946,
+              "train_s": 83.03253879200201,
+              "test_s": 35.3598957080394,
+              "seconds": 118.39243450004142,
+              "worker_start": 535832.268635791,
+              "worker_end": 535950.661094083,
+              "repeat": 1,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 1,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.3505041736812547,
+              "train_s": 78.83950529200956,
+              "test_s": 33.05932616698556,
+              "seconds": 111.89883145899512,
+              "worker_start": 535832.268828916,
+              "worker_end": 535944.167688416,
+              "repeat": 1,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 2,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.3381299153174916,
+              "train_s": 85.45915579097345,
+              "test_s": 34.87965699995402,
+              "seconds": 120.33881279092748,
+              "worker_start": 535832.26856975,
+              "worker_end": 535952.607410708,
+              "repeat": 1,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 3,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.4260075298756943,
+              "train_s": 85.0990381250158,
+              "test_s": 34.9682571250014,
+              "seconds": 120.0672952500172,
+              "worker_start": 535832.268806125,
+              "worker_end": 535952.33613425,
+              "repeat": 1,
+              "train_fraction": 0.05
+            }
+          ]
+        },
+        {
+          "n_configs": 4,
+          "train_fraction": 0.05,
+          "workers": 4,
+          "repeat": 2,
+          "parallel_s": 122.13,
+          "sum_config_train_test_s": 479.03,
+          "wave_times_s": [
+            122.13
+          ],
+          "per_config": [
+            {
+              "config_index": 0,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.3219002004763946,
+              "train_s": 81.14147654094268,
+              "test_s": 33.42309525003657,
+              "seconds": 114.56457179097924,
+              "worker_start": 535957.99311775,
+              "worker_end": 536072.557703375,
+              "repeat": 2,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 1,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.3505041736812547,
+              "train_s": 87.00382091698702,
+              "test_s": 35.120133958989754,
+              "seconds": 122.12395487597678,
+              "worker_start": 535957.990281708,
+              "worker_end": 536080.114256916,
+              "repeat": 2,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 2,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.3381299153174916,
+              "train_s": 85.25385125004686,
+              "test_s": 35.97634491696954,
+              "seconds": 121.2301961670164,
+              "worker_start": 535957.996847958,
+              "worker_end": 536079.227061291,
+              "repeat": 2,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 3,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.4260075298756943,
+              "train_s": 86.84642091707792,
+              "test_s": 34.260809832951054,
+              "seconds": 121.10723075002898,
+              "worker_start": 535957.988373291,
+              "worker_end": 536079.095623875,
+              "repeat": 2,
+              "train_fraction": 0.05
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n_configs": 8,
+      "train_fraction": 0.05,
+      "workers": 1,
+      "mean_parallel_s": 537.37,
+      "std_parallel_s": 1.12,
+      "runs": [
+        {
+          "n_configs": 8,
+          "train_fraction": 0.05,
+          "workers": 1,
+          "repeat": 1,
+          "parallel_s": 538.49,
+          "sum_config_train_test_s": 538.49,
+          "wave_times_s": [
+            68.04,
+            68.37,
+            68.4,
+            68.29,
+            65.72,
+            65.56,
+            67.35,
+            66.76
+          ],
+          "per_config": [
+            {
+              "config_index": 0,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.3219002004763946,
+              "train_s": 46.00420204200782,
+              "test_s": 22.0326439589262,
+              "seconds": 68.03684600093402,
+              "worker_start": 536084.995620583,
+              "worker_end": 536153.03247425,
+              "repeat": 1,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 1,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.3505041736812547,
+              "train_s": 46.31384608394001,
+              "test_s": 22.053239041008055,
+              "seconds": 68.36708512494806,
+              "worker_start": 536157.554511916,
+              "worker_end": 536225.921604625,
+              "repeat": 1,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 2,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.3381299153174916,
+              "train_s": 46.35346408293117,
+              "test_s": 22.048828416038305,
+              "seconds": 68.40229249896947,
+              "worker_start": 536230.593982208,
+              "worker_end": 536298.996284458,
+              "repeat": 1,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 3,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.4260075298756943,
+              "train_s": 46.23428241699003,
+              "test_s": 22.059068083995953,
+              "seconds": 68.29335050098598,
+              "worker_start": 536303.466161458,
+              "worker_end": 536371.759521291,
+              "repeat": 1,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 4,
+              "cfg": {
+                "model": "MARBERT",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.716622096946843,
+              "train_s": 45.02869183302391,
+              "test_s": 20.693780125002377,
+              "seconds": 65.72247195802629,
+              "worker_start": 536376.917025625,
+              "worker_end": 536442.639505916,
+              "repeat": 1,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 5,
+              "cfg": {
+                "model": "MARBERT",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7641270049993683,
+              "train_s": 44.890688499901444,
+              "test_s": 20.66703354206402,
+              "seconds": 65.55772204196546,
+              "worker_start": 536447.361987916,
+              "worker_end": 536512.919719875,
+              "repeat": 1,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 6,
+              "cfg": {
+                "model": "AraBERTv02",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.07055553411889522,
+              "train_s": 45.984268500003964,
+              "test_s": 21.365709125064313,
+              "seconds": 67.34997762506828,
+              "worker_start": 536517.528897958,
+              "worker_end": 536584.878887166,
+              "repeat": 1,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 7,
+              "cfg": {
+                "model": "AraBERTv02",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.11556037652347058,
+              "train_s": 44.86774662497919,
+              "test_s": 21.896823541028425,
+              "seconds": 66.76457016600762,
+              "worker_start": 536589.540960541,
+              "worker_end": 536656.305546291,
+              "repeat": 1,
+              "train_fraction": 0.05
+            }
+          ]
+        },
+        {
+          "n_configs": 8,
+          "train_fraction": 0.05,
+          "workers": 1,
+          "repeat": 2,
+          "parallel_s": 536.24,
+          "sum_config_train_test_s": 536.24,
+          "wave_times_s": [
+            68.19,
+            67.99,
+            68.32,
+            68.24,
+            65.89,
+            65.5,
+            66.52,
+            65.6
+          ],
+          "per_config": [
+            {
+              "config_index": 0,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.3219002004763946,
+              "train_s": 46.11077404092066,
+              "test_s": 22.07456420804374,
+              "seconds": 68.1853382489644,
+              "worker_start": 536661.378809625,
+              "worker_end": 536729.564156583,
+              "repeat": 2,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 1,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.3505041736812547,
+              "train_s": 45.95408725005109,
+              "test_s": 22.033752749906853,
+              "seconds": 67.98783999995794,
+              "worker_start": 536734.237871291,
+              "worker_end": 536802.225720291,
+              "repeat": 2,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 2,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.3381299153174916,
+              "train_s": 46.25306483299937,
+              "test_s": 22.063607458025217,
+              "seconds": 68.31667229102459,
+              "worker_start": 536806.965557333,
+              "worker_end": 536875.282237833,
+              "repeat": 2,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 3,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.4260075298756943,
+              "train_s": 46.186746582970954,
+              "test_s": 22.05203249992337,
+              "seconds": 68.23877908289433,
+              "worker_start": 536879.93087975,
+              "worker_end": 536948.169667541,
+              "repeat": 2,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 4,
+              "cfg": {
+                "model": "MARBERT",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.716622096946843,
+              "train_s": 45.15441554109566,
+              "test_s": 20.739183750003576,
+              "seconds": 65.89359929109924,
+              "worker_start": 536953.053044,
+              "worker_end": 537018.946651458,
+              "repeat": 2,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 5,
+              "cfg": {
+                "model": "MARBERT",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7641270049993683,
+              "train_s": 44.81969079107512,
+              "test_s": 20.679404792026617,
+              "seconds": 65.49909558310173,
+              "worker_start": 537023.880556625,
+              "worker_end": 537089.379659958,
+              "repeat": 2,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 6,
+              "cfg": {
+                "model": "AraBERTv02",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.07055553411889522,
+              "train_s": 45.44203858298715,
+              "test_s": 21.077906999969855,
+              "seconds": 66.519945582957,
+              "worker_start": 537093.97784125,
+              "worker_end": 537160.497803583,
+              "repeat": 2,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 7,
+              "cfg": {
+                "model": "AraBERTv02",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.11556037652347058,
+              "train_s": 44.508881582994945,
+              "test_s": 21.092259916942567,
+              "seconds": 65.60114149993751,
+              "worker_start": 537165.140383625,
+              "worker_end": 537230.741538541,
+              "repeat": 2,
+              "train_fraction": 0.05
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n_configs": 8,
+      "train_fraction": 0.05,
+      "workers": 2,
+      "mean_parallel_s": 327.36,
+      "std_parallel_s": 1.29,
+      "runs": [
+        {
+          "n_configs": 8,
+          "train_fraction": 0.05,
+          "workers": 2,
+          "repeat": 1,
+          "parallel_s": 326.07,
+          "sum_config_train_test_s": 645.21,
+          "wave_times_s": [
+            80.89,
+            84.2,
+            80.09,
+            80.89
+          ],
+          "per_config": [
+            {
+              "config_index": 0,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.3219002004763946,
+              "train_s": 55.91651583299972,
+              "test_s": 24.976241125026718,
+              "seconds": 80.89275695802644,
+              "worker_start": 537235.550896833,
+              "worker_end": 537316.443672541,
+              "repeat": 1,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 1,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.3505041736812547,
+              "train_s": 51.97253158397507,
+              "test_s": 25.06008241593372,
+              "seconds": 77.03261399990879,
+              "worker_start": 537235.550839166,
+              "worker_end": 537312.583462083,
+              "repeat": 1,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 2,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.3381299153174916,
+              "train_s": 57.01860591699369,
+              "test_s": 27.176432040985674,
+              "seconds": 84.19503795797937,
+              "worker_start": 537321.355873041,
+              "worker_end": 537405.550920208,
+              "repeat": 1,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 3,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.4260075298756943,
+              "train_s": 55.63940820796415,
+              "test_s": 26.383930833893828,
+              "seconds": 82.02333904185798,
+              "worker_start": 537321.355888208,
+              "worker_end": 537403.379236708,
+              "repeat": 1,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 4,
+              "cfg": {
+                "model": "MARBERT",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.716622096946843,
+              "train_s": 53.37157770805061,
+              "test_s": 26.230673625017516,
+              "seconds": 79.60225133306812,
+              "worker_start": 537410.592060625,
+              "worker_end": 537490.194322416,
+              "repeat": 1,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 5,
+              "cfg": {
+                "model": "MARBERT",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7641270049993683,
+              "train_s": 55.62334104103502,
+              "test_s": 24.468949000001885,
+              "seconds": 80.0922900410369,
+              "worker_start": 537410.59213925,
+              "worker_end": 537490.684447916,
+              "repeat": 1,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 6,
+              "cfg": {
+                "model": "AraBERTv02",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.07055553411889522,
+              "train_s": 53.78926816699095,
+              "test_s": 27.096703374991193,
+              "seconds": 80.88597154198214,
+              "worker_start": 537495.607361458,
+              "worker_end": 537576.493341916,
+              "repeat": 1,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 7,
+              "cfg": {
+                "model": "AraBERTv02",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.11556037652347058,
+              "train_s": 55.836649957927875,
+              "test_s": 24.645449207979254,
+              "seconds": 80.48209916590713,
+              "worker_start": 537495.607352875,
+              "worker_end": 537576.08946775,
+              "repeat": 1,
+              "train_fraction": 0.05
+            }
+          ]
+        },
+        {
+          "n_configs": 8,
+          "train_fraction": 0.05,
+          "workers": 2,
+          "repeat": 2,
+          "parallel_s": 328.65,
+          "sum_config_train_test_s": 650.94,
+          "wave_times_s": [
+            84.09,
+            84.1,
+            81.29,
+            79.17
+          ],
+          "per_config": [
+            {
+              "config_index": 0,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.3219002004763946,
+              "train_s": 55.89488766598515,
+              "test_s": 26.01184108306188,
+              "seconds": 81.90672874904703,
+              "worker_start": 537581.566634625,
+              "worker_end": 537663.473372166,
+              "repeat": 2,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 1,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.3505041736812547,
+              "train_s": 57.320511209079996,
+              "test_s": 26.76490162499249,
+              "seconds": 84.08541283407249,
+              "worker_start": 537581.566654541,
+              "worker_end": 537665.652079375,
+              "repeat": 2,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 2,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.3381299153174916,
+              "train_s": 57.38259004196152,
+              "test_s": 26.722387333982624,
+              "seconds": 84.10497737594415,
+              "worker_start": 537670.629517916,
+              "worker_end": 537754.734505458,
+              "repeat": 2,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 3,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.4260075298756943,
+              "train_s": 55.95894679205958,
+              "test_s": 26.32631745794788,
+              "seconds": 82.28526425000746,
+              "worker_start": 537670.629577333,
+              "worker_end": 537752.914850458,
+              "repeat": 2,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 4,
+              "cfg": {
+                "model": "MARBERT",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.716622096946843,
+              "train_s": 54.93106454203371,
+              "test_s": 26.361102749942802,
+              "seconds": 81.29216729197651,
+              "worker_start": 537759.757052416,
+              "worker_end": 537841.049236625,
+              "repeat": 2,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 5,
+              "cfg": {
+                "model": "MARBERT",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7641270049993683,
+              "train_s": 55.6419287500903,
+              "test_s": 24.927332625025883,
+              "seconds": 80.56926137511618,
+              "worker_start": 537759.757056083,
+              "worker_end": 537840.326332583,
+              "repeat": 2,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 6,
+              "cfg": {
+                "model": "AraBERTv02",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.07055553411889522,
+              "train_s": 51.75170191691723,
+              "test_s": 25.770406709052622,
+              "seconds": 77.52210862596985,
+              "worker_start": 537845.970228416,
+              "worker_end": 537923.492355541,
+              "repeat": 2,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 7,
+              "cfg": {
+                "model": "AraBERTv02",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.11556037652347058,
+              "train_s": 54.17599529202562,
+              "test_s": 24.993843083037063,
+              "seconds": 79.16983837506268,
+              "worker_start": 537845.970223916,
+              "worker_end": 537925.140074583,
+              "repeat": 2,
+              "train_fraction": 0.05
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n_configs": 8,
+      "train_fraction": 0.05,
+      "workers": 4,
+      "mean_parallel_s": 242.2,
+      "std_parallel_s": 4.64,
+      "runs": [
+        {
+          "n_configs": 8,
+          "train_fraction": 0.05,
+          "workers": 4,
+          "repeat": 1,
+          "parallel_s": 237.56,
+          "sum_config_train_test_s": 924.37,
+          "wave_times_s": [
+            117.69,
+            119.87
+          ],
+          "per_config": [
+            {
+              "config_index": 0,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.3219002004763946,
+              "train_s": 74.98576812504325,
+              "test_s": 32.73444116697647,
+              "seconds": 107.72020929201972,
+              "worker_start": 537930.356494166,
+              "worker_end": 538038.076718875,
+              "repeat": 1,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 1,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.3505041736812547,
+              "train_s": 83.01654879190028,
+              "test_s": 34.66861654201057,
+              "seconds": 117.68516533391085,
+              "worker_start": 537930.357113791,
+              "worker_end": 538048.042337583,
+              "repeat": 1,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 2,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.3381299153174916,
+              "train_s": 80.55655099998694,
+              "test_s": 33.60093745798804,
+              "seconds": 114.15748845797498,
+              "worker_start": 537930.356506333,
+              "worker_end": 538044.514012916,
+              "repeat": 1,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 3,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.4260075298756943,
+              "train_s": 83.41967191605363,
+              "test_s": 34.011913499911316,
+              "seconds": 117.43158541596495,
+              "worker_start": 537930.3568525,
+              "worker_end": 538047.788474708,
+              "repeat": 1,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 4,
+              "cfg": {
+                "model": "MARBERT",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.716622096946843,
+              "train_s": 87.8055049580289,
+              "test_s": 31.660798666998744,
+              "seconds": 119.46630362502765,
+              "worker_start": 538053.515815333,
+              "worker_end": 538172.982141416,
+              "repeat": 1,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 5,
+              "cfg": {
+                "model": "MARBERT",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7641270049993683,
+              "train_s": 88.22319212497678,
+              "test_s": 31.441177208092995,
+              "seconds": 119.66436933306977,
+              "worker_start": 538053.515301291,
+              "worker_end": 538173.179695791,
+              "repeat": 1,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 6,
+              "cfg": {
+                "model": "AraBERTv02",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.07055553411889522,
+              "train_s": 87.58554354100488,
+              "test_s": 31.625937290955335,
+              "seconds": 119.21148083196022,
+              "worker_start": 538053.30584825,
+              "worker_end": 538172.517348875,
+              "repeat": 1,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 7,
+              "cfg": {
+                "model": "AraBERTv02",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.11556037652347058,
+              "train_s": 79.6068885839777,
+              "test_s": 29.43022395798471,
+              "seconds": 109.03711254196241,
+              "worker_start": 538053.305830416,
+              "worker_end": 538162.342966833,
+              "repeat": 1,
+              "train_fraction": 0.05
+            }
+          ]
+        },
+        {
+          "n_configs": 8,
+          "train_fraction": 0.05,
+          "workers": 4,
+          "repeat": 2,
+          "parallel_s": 246.85,
+          "sum_config_train_test_s": 959.64,
+          "wave_times_s": [
+            120.81,
+            126.04
+          ],
+          "per_config": [
+            {
+              "config_index": 0,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.3219002004763946,
+              "train_s": 76.45566516707186,
+              "test_s": 33.23056329099927,
+              "seconds": 109.68622845807113,
+              "worker_start": 538179.004257791,
+              "worker_end": 538288.690500083,
+              "repeat": 2,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 1,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.3505041736812547,
+              "train_s": 79.6163129999768,
+              "test_s": 35.84769666695502,
+              "seconds": 115.46400966693182,
+              "worker_start": 538179.004573791,
+              "worker_end": 538294.468611625,
+              "repeat": 2,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 2,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.3381299153174916,
+              "train_s": 83.14394687500317,
+              "test_s": 37.42312791699078,
+              "seconds": 120.56707479199395,
+              "worker_start": 538179.003911833,
+              "worker_end": 538299.571008,
+              "repeat": 2,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 3,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.4260075298756943,
+              "train_s": 83.29439066699706,
+              "test_s": 37.51988441706635,
+              "seconds": 120.81427508406341,
+              "worker_start": 538178.995916458,
+              "worker_end": 538299.810214458,
+              "repeat": 2,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 4,
+              "cfg": {
+                "model": "MARBERT",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.716622096946843,
+              "train_s": 93.70447191607673,
+              "test_s": 32.12501295807306,
+              "seconds": 125.82948487414978,
+              "worker_start": 538305.440522,
+              "worker_end": 538431.270029291,
+              "repeat": 2,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 5,
+              "cfg": {
+                "model": "MARBERT",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7641270049993683,
+              "train_s": 93.38692729198374,
+              "test_s": 31.059557416010648,
+              "seconds": 124.44648470799439,
+              "worker_start": 538305.440918791,
+              "worker_end": 538429.887432333,
+              "repeat": 2,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 6,
+              "cfg": {
+                "model": "AraBERTv02",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.07055553411889522,
+              "train_s": 92.63414183293935,
+              "test_s": 32.80006916599814,
+              "seconds": 125.43421099893749,
+              "worker_start": 538305.234020708,
+              "worker_end": 538430.668254708,
+              "repeat": 2,
+              "train_fraction": 0.05
+            },
+            {
+              "config_index": 7,
+              "cfg": {
+                "model": "AraBERTv02",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.11556037652347058,
+              "train_s": 85.63021145900711,
+              "test_s": 31.768785499967635,
+              "seconds": 117.39899695897475,
+              "worker_start": 538305.234065166,
+              "worker_end": 538422.633085125,
+              "repeat": 2,
+              "train_fraction": 0.05
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n_configs": 2,
+      "train_fraction": 0.1,
+      "workers": 1,
+      "mean_parallel_s": 150.77,
+      "std_parallel_s": 0.11,
+      "runs": [
+        {
+          "n_configs": 2,
+          "train_fraction": 0.1,
+          "workers": 1,
+          "repeat": 1,
+          "parallel_s": 150.67,
+          "sum_config_train_test_s": 150.67,
+          "wave_times_s": [
+            75.37,
+            75.3
+          ],
+          "per_config": [
+            {
+              "config_index": 0,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7008837665427803,
+              "train_s": 53.348415083950385,
+              "test_s": 22.02171358303167,
+              "seconds": 75.37012866698205,
+              "worker_start": 538436.481728666,
+              "worker_end": 538511.85186725,
+              "repeat": 1,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 1,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7788178918412014,
+              "train_s": 53.286828707903624,
+              "test_s": 22.008771874941885,
+              "seconds": 75.29560058284551,
+              "worker_start": 538516.424575875,
+              "worker_end": 538591.720185041,
+              "repeat": 1,
+              "train_fraction": 0.1
+            }
+          ]
+        },
+        {
+          "n_configs": 2,
+          "train_fraction": 0.1,
+          "workers": 1,
+          "repeat": 2,
+          "parallel_s": 150.88,
+          "sum_config_train_test_s": 150.88,
+          "wave_times_s": [
+            75.41,
+            75.47
+          ],
+          "per_config": [
+            {
+              "config_index": 0,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7008837665427803,
+              "train_s": 53.32579124998301,
+              "test_s": 22.079576040967368,
+              "seconds": 75.40536729095038,
+              "worker_start": 538596.247597,
+              "worker_end": 538671.652975416,
+              "repeat": 2,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 1,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7788178918412014,
+              "train_s": 53.42915362503845,
+              "test_s": 22.045828750007786,
+              "seconds": 75.47498237504624,
+              "worker_start": 538676.195222541,
+              "worker_end": 538751.670214666,
+              "repeat": 2,
+              "train_fraction": 0.1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n_configs": 2,
+      "train_fraction": 0.1,
+      "workers": 2,
+      "mean_parallel_s": 93.53,
+      "std_parallel_s": 2.05,
+      "runs": [
+        {
+          "n_configs": 2,
+          "train_fraction": 0.1,
+          "workers": 2,
+          "repeat": 1,
+          "parallel_s": 95.58,
+          "sum_config_train_test_s": 190.72,
+          "wave_times_s": [
+            95.58
+          ],
+          "per_config": [
+            {
+              "config_index": 0,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7008837665427803,
+              "train_s": 68.80715054203756,
+              "test_s": 26.775785250007175,
+              "seconds": 95.58293579204474,
+              "worker_start": 538756.312527791,
+              "worker_end": 538851.89547175,
+              "repeat": 1,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 1,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7788178918412014,
+              "train_s": 67.3769475830486,
+              "test_s": 27.764810665976256,
+              "seconds": 95.14175824902486,
+              "worker_start": 538756.312244375,
+              "worker_end": 538851.454013166,
+              "repeat": 1,
+              "train_fraction": 0.1
+            }
+          ]
+        },
+        {
+          "n_configs": 2,
+          "train_fraction": 0.1,
+          "workers": 2,
+          "repeat": 2,
+          "parallel_s": 91.48,
+          "sum_config_train_test_s": 178.82,
+          "wave_times_s": [
+            91.48
+          ],
+          "per_config": [
+            {
+              "config_index": 0,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7008837665427803,
+              "train_s": 66.23070675006602,
+              "test_s": 25.248871417017654,
+              "seconds": 91.47957816708367,
+              "worker_start": 538856.767951333,
+              "worker_end": 538948.247542291,
+              "repeat": 2,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 1,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7788178918412014,
+              "train_s": 62.831499207997695,
+              "test_s": 24.50516679196153,
+              "seconds": 87.33666599995922,
+              "worker_start": 538856.76789375,
+              "worker_end": 538944.10457,
+              "repeat": 2,
+              "train_fraction": 0.1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n_configs": 2,
+      "train_fraction": 0.1,
+      "workers": 4,
+      "mean_parallel_s": 94.19,
+      "std_parallel_s": 1.46,
+      "runs": [
+        {
+          "n_configs": 2,
+          "train_fraction": 0.1,
+          "workers": 4,
+          "repeat": 1,
+          "parallel_s": 95.65,
+          "sum_config_train_test_s": 190.94,
+          "wave_times_s": [
+            95.65
+          ],
+          "per_config": [
+            {
+              "config_index": 0,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7008837665427803,
+              "train_s": 68.83270129200537,
+              "test_s": 26.817505458020605,
+              "seconds": 95.65020675002597,
+              "worker_start": 538953.116322458,
+              "worker_end": 539048.766537666,
+              "repeat": 1,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 1,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7788178918412014,
+              "train_s": 67.39903520909138,
+              "test_s": 27.89209162502084,
+              "seconds": 95.29112683411222,
+              "worker_start": 538953.116301916,
+              "worker_end": 539048.407440041,
+              "repeat": 1,
+              "train_fraction": 0.1
+            }
+          ]
+        },
+        {
+          "n_configs": 2,
+          "train_fraction": 0.1,
+          "workers": 4,
+          "repeat": 2,
+          "parallel_s": 92.73,
+          "sum_config_train_test_s": 182.47,
+          "wave_times_s": [
+            92.73
+          ],
+          "per_config": [
+            {
+              "config_index": 0,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7008837665427803,
+              "train_s": 66.96570341708139,
+              "test_s": 25.766313875094056,
+              "seconds": 92.73201729217544,
+              "worker_start": 539053.710699791,
+              "worker_end": 539146.442727291,
+              "repeat": 2,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 1,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7788178918412014,
+              "train_s": 64.26666675007436,
+              "test_s": 25.473012374946848,
+              "seconds": 89.73967912502121,
+              "worker_start": 539053.710710833,
+              "worker_end": 539143.450399083,
+              "repeat": 2,
+              "train_fraction": 0.1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n_configs": 4,
+      "train_fraction": 0.1,
+      "workers": 1,
+      "mean_parallel_s": 306.09,
+      "std_parallel_s": 4.13,
+      "runs": [
+        {
+          "n_configs": 4,
+          "train_fraction": 0.1,
+          "workers": 1,
+          "repeat": 1,
+          "parallel_s": 310.22,
+          "sum_config_train_test_s": 310.22,
+          "wave_times_s": [
+            77.01,
+            77.49,
+            78.57,
+            77.14
+          ],
+          "per_config": [
+            {
+              "config_index": 0,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7008837665427803,
+              "train_s": 54.238929167040624,
+              "test_s": 22.77440024993848,
+              "seconds": 77.0133294169791,
+              "worker_start": 539151.155022708,
+              "worker_end": 539228.168363958,
+              "repeat": 1,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 1,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7788178918412014,
+              "train_s": 54.840045166085474,
+              "test_s": 22.650213874992914,
+              "seconds": 77.49025904107839,
+              "worker_start": 539232.797989875,
+              "worker_end": 539310.288258125,
+              "repeat": 1,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 2,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.7012384170172327,
+              "train_s": 55.838174332981,
+              "test_s": 22.7345287919743,
+              "seconds": 78.5727031249553,
+              "worker_start": 539314.875954583,
+              "worker_end": 539393.44866675,
+              "repeat": 1,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 3,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.7745242582471623,
+              "train_s": 55.104831666103564,
+              "test_s": 22.03858037502505,
+              "seconds": 77.14341204112861,
+              "worker_start": 539398.07161225,
+              "worker_end": 539475.215032625,
+              "repeat": 1,
+              "train_fraction": 0.1
+            }
+          ]
+        },
+        {
+          "n_configs": 4,
+          "train_fraction": 0.1,
+          "workers": 1,
+          "repeat": 2,
+          "parallel_s": 301.96,
+          "sum_config_train_test_s": 301.96,
+          "wave_times_s": [
+            75.41,
+            75.29,
+            75.59,
+            75.67
+          ],
+          "per_config": [
+            {
+              "config_index": 0,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7008837665427803,
+              "train_s": 53.30432820797432,
+              "test_s": 22.1101273749955,
+              "seconds": 75.41445558296982,
+              "worker_start": 539479.792779083,
+              "worker_end": 539555.207242791,
+              "repeat": 2,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 1,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7788178918412014,
+              "train_s": 53.25543350004591,
+              "test_s": 22.037963415961713,
+              "seconds": 75.29339691600762,
+              "worker_start": 539559.711100666,
+              "worker_end": 539635.004506916,
+              "repeat": 2,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 2,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.7012384170172327,
+              "train_s": 53.56288945896085,
+              "test_s": 22.02264970797114,
+              "seconds": 75.585539166932,
+              "worker_start": 539639.539164041,
+              "worker_end": 539715.124712166,
+              "repeat": 2,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 3,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.7745242582471623,
+              "train_s": 53.66431729204487,
+              "test_s": 22.00679150002543,
+              "seconds": 75.6711087920703,
+              "worker_start": 539719.916669333,
+              "worker_end": 539795.587787375,
+              "repeat": 2,
+              "train_fraction": 0.1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n_configs": 4,
+      "train_fraction": 0.1,
+      "workers": 2,
+      "mean_parallel_s": 192.64,
+      "std_parallel_s": 0.37,
+      "runs": [
+        {
+          "n_configs": 4,
+          "train_fraction": 0.1,
+          "workers": 2,
+          "repeat": 1,
+          "parallel_s": 193.01,
+          "sum_config_train_test_s": 383.7,
+          "wave_times_s": [
+            96.01,
+            97.01
+          ],
+          "per_config": [
+            {
+              "config_index": 0,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7008837665427803,
+              "train_s": 68.88901004206855,
+              "test_s": 27.119553541997448,
+              "seconds": 96.008563584066,
+              "worker_start": 539800.229727833,
+              "worker_end": 539896.238307833,
+              "repeat": 1,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 1,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7788178918412014,
+              "train_s": 67.28965979197528,
+              "test_s": 28.188337750034407,
+              "seconds": 95.47799754200969,
+              "worker_start": 539800.229773791,
+              "worker_end": 539895.707781458,
+              "repeat": 1,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 2,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.7012384170172327,
+              "train_s": 69.16294833295979,
+              "test_s": 26.043702540919185,
+              "seconds": 95.20665087387897,
+              "worker_start": 539901.190534833,
+              "worker_end": 539996.397196125,
+              "repeat": 1,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 3,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.7745242582471623,
+              "train_s": 70.08039995795116,
+              "test_s": 26.925307874917053,
+              "seconds": 97.00570783286821,
+              "worker_start": 539901.190530958,
+              "worker_end": 539998.196247666,
+              "repeat": 1,
+              "train_fraction": 0.1
+            }
+          ]
+        },
+        {
+          "n_configs": 4,
+          "train_fraction": 0.1,
+          "workers": 2,
+          "repeat": 2,
+          "parallel_s": 192.27,
+          "sum_config_train_test_s": 380.67,
+          "wave_times_s": [
+            95.8,
+            96.47
+          ],
+          "per_config": [
+            {
+              "config_index": 0,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7008837665427803,
+              "train_s": 67.65600533306133,
+              "test_s": 25.607908833073452,
+              "seconds": 93.26391416613478,
+              "worker_start": 540003.155146958,
+              "worker_end": 540096.419073083,
+              "repeat": 2,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 1,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7788178918412014,
+              "train_s": 68.80988291697577,
+              "test_s": 26.991740167024545,
+              "seconds": 95.80162308400031,
+              "worker_start": 540003.155173708,
+              "worker_end": 540098.956807166,
+              "repeat": 2,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 2,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.7012384170172327,
+              "train_s": 69.9081061660545,
+              "test_s": 26.558253124938346,
+              "seconds": 96.46635929099284,
+              "worker_start": 540103.8164885,
+              "worker_end": 540200.282858875,
+              "repeat": 2,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 3,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.7745242582471623,
+              "train_s": 68.56139870802872,
+              "test_s": 26.577397707966156,
+              "seconds": 95.13879641599488,
+              "worker_start": 540103.816494,
+              "worker_end": 540198.955299416,
+              "repeat": 2,
+              "train_fraction": 0.1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n_configs": 4,
+      "train_fraction": 0.1,
+      "workers": 4,
+      "mean_parallel_s": 138.92,
+      "std_parallel_s": 1.32,
+      "runs": [
+        {
+          "n_configs": 4,
+          "train_fraction": 0.1,
+          "workers": 4,
+          "repeat": 1,
+          "parallel_s": 137.6,
+          "sum_config_train_test_s": 529.61,
+          "wave_times_s": [
+            137.6
+          ],
+          "per_config": [
+            {
+              "config_index": 0,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7008837665427803,
+              "train_s": 93.54253454203717,
+              "test_s": 25.282303959014826,
+              "seconds": 118.824838501052,
+              "worker_start": 540205.421299416,
+              "worker_end": 540324.246430625,
+              "repeat": 1,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 1,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7788178918412014,
+              "train_s": 101.57904254202731,
+              "test_s": 34.219235708005726,
+              "seconds": 135.79827825003304,
+              "worker_start": 540205.421331666,
+              "worker_end": 540341.22036825,
+              "repeat": 1,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 2,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.7012384170172327,
+              "train_s": 104.44589624996297,
+              "test_s": 32.94076845794916,
+              "seconds": 137.38666470791213,
+              "worker_start": 540205.42133325,
+              "worker_end": 540342.808019666,
+              "repeat": 1,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 3,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.7745242582471623,
+              "train_s": 105.13533729105256,
+              "test_s": 32.461952375015244,
+              "seconds": 137.5972896660678,
+              "worker_start": 540205.421649375,
+              "worker_end": 540343.018961,
+              "repeat": 1,
+              "train_fraction": 0.1
+            }
+          ]
+        },
+        {
+          "n_configs": 4,
+          "train_fraction": 0.1,
+          "workers": 4,
+          "repeat": 2,
+          "parallel_s": 140.24,
+          "sum_config_train_test_s": 550.13,
+          "wave_times_s": [
+            140.24
+          ],
+          "per_config": [
+            {
+              "config_index": 0,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7008837665427803,
+              "train_s": 97.40133266604971,
+              "test_s": 33.74230979103595,
+              "seconds": 131.14364245708566,
+              "worker_start": 540348.68447,
+              "worker_end": 540479.828132583,
+              "repeat": 2,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 1,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7788178918412014,
+              "train_s": 105.39087999996264,
+              "test_s": 34.84911870805081,
+              "seconds": 140.23999870801345,
+              "worker_start": 540348.68450025,
+              "worker_end": 540488.92452425,
+              "repeat": 2,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 2,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.7012384170172327,
+              "train_s": 104.87919120793231,
+              "test_s": 34.93814395798836,
+              "seconds": 139.81733516592067,
+              "worker_start": 540348.6857935,
+              "worker_end": 540488.503174791,
+              "repeat": 2,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 3,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.7745242582471623,
+              "train_s": 103.8495112080127,
+              "test_s": 35.083297415985726,
+              "seconds": 138.93280862399843,
+              "worker_start": 540348.684415958,
+              "worker_end": 540487.617274541,
+              "repeat": 2,
+              "train_fraction": 0.1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n_configs": 8,
+      "train_fraction": 0.1,
+      "workers": 1,
+      "mean_parallel_s": 594.36,
+      "std_parallel_s": 0.64,
+      "runs": [
+        {
+          "n_configs": 8,
+          "train_fraction": 0.1,
+          "workers": 1,
+          "repeat": 1,
+          "parallel_s": 593.72,
+          "sum_config_train_test_s": 593.72,
+          "wave_times_s": [
+            75.41,
+            75.3,
+            75.67,
+            75.94,
+            72.75,
+            73.26,
+            73.18,
+            72.22
+          ],
+          "per_config": [
+            {
+              "config_index": 0,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7008837665427803,
+              "train_s": 53.38905845803674,
+              "test_s": 22.0186122499872,
+              "seconds": 75.40767070802394,
+              "worker_start": 540493.873573,
+              "worker_end": 540569.281254166,
+              "repeat": 1,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 1,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7788178918412014,
+              "train_s": 53.26931487501133,
+              "test_s": 22.029456124990247,
+              "seconds": 75.29877100000158,
+              "worker_start": 540573.892386583,
+              "worker_end": 540649.191166,
+              "repeat": 1,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 2,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.7012384170172327,
+              "train_s": 53.61910649994388,
+              "test_s": 22.053962541976944,
+              "seconds": 75.67306904192083,
+              "worker_start": 540653.76510175,
+              "worker_end": 540729.438182083,
+              "repeat": 1,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 3,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.7745242582471623,
+              "train_s": 53.910550832981244,
+              "test_s": 22.026807000045665,
+              "seconds": 75.93735783302691,
+              "worker_start": 540734.163373583,
+              "worker_end": 540810.1007415,
+              "repeat": 1,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 4,
+              "cfg": {
+                "model": "MARBERT",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7754479134209591,
+              "train_s": 51.97824900003616,
+              "test_s": 20.766848457977176,
+              "seconds": 72.74509745801333,
+              "worker_start": 540815.098010083,
+              "worker_end": 540887.843118541,
+              "repeat": 1,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 5,
+              "cfg": {
+                "model": "MARBERT",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.8711244426678483,
+              "train_s": 52.47923587495461,
+              "test_s": 20.78461408300791,
+              "seconds": 73.26384995796252,
+              "worker_start": 540892.542861833,
+              "worker_end": 540965.80672225,
+              "repeat": 1,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 6,
+              "cfg": {
+                "model": "AraBERTv02",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.29704581103462413,
+              "train_s": 52.06114662496839,
+              "test_s": 21.117377083050087,
+              "seconds": 73.17852370801847,
+              "worker_start": 540970.574359875,
+              "worker_end": 541043.752895708,
+              "repeat": 1,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 7,
+              "cfg": {
+                "model": "AraBERTv02",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.4009812520797771,
+              "train_s": 51.135096541955136,
+              "test_s": 21.08535812504124,
+              "seconds": 72.22045466699637,
+              "worker_start": 541048.419074291,
+              "worker_end": 541120.639540833,
+              "repeat": 1,
+              "train_fraction": 0.1
+            }
+          ]
+        },
+        {
+          "n_configs": 8,
+          "train_fraction": 0.1,
+          "workers": 1,
+          "repeat": 2,
+          "parallel_s": 595.0,
+          "sum_config_train_test_s": 595.0,
+          "wave_times_s": [
+            75.63,
+            75.47,
+            75.88,
+            75.96,
+            73.89,
+            72.79,
+            73.1,
+            72.28
+          ],
+          "per_config": [
+            {
+              "config_index": 0,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7008837665427803,
+              "train_s": 53.51894575008191,
+              "test_s": 22.113634041976184,
+              "seconds": 75.6325797920581,
+              "worker_start": 541125.736139625,
+              "worker_end": 541201.368728875,
+              "repeat": 2,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 1,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7788178918412014,
+              "train_s": 53.40798587491736,
+              "test_s": 22.062621915945783,
+              "seconds": 75.47060779086314,
+              "worker_start": 541206.00174125,
+              "worker_end": 541281.472359333,
+              "repeat": 2,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 2,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.7012384170172327,
+              "train_s": 53.71588687505573,
+              "test_s": 22.161147749982774,
+              "seconds": 75.8770346250385,
+              "worker_start": 541286.227230583,
+              "worker_end": 541362.104275,
+              "repeat": 2,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 3,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.7745242582471623,
+              "train_s": 53.89671170897782,
+              "test_s": 22.06284233299084,
+              "seconds": 75.95955404196866,
+              "worker_start": 541366.964724416,
+              "worker_end": 541442.924291583,
+              "repeat": 2,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 4,
+              "cfg": {
+                "model": "MARBERT",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7754479134209591,
+              "train_s": 52.26172583294101,
+              "test_s": 21.62632554199081,
+              "seconds": 73.88805137493182,
+              "worker_start": 541447.95417675,
+              "worker_end": 541521.842240625,
+              "repeat": 2,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 5,
+              "cfg": {
+                "model": "MARBERT",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.8711244426678483,
+              "train_s": 52.08258762501646,
+              "test_s": 20.706575167016126,
+              "seconds": 72.78916279203258,
+              "worker_start": 541527.129233708,
+              "worker_end": 541599.918406916,
+              "repeat": 2,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 6,
+              "cfg": {
+                "model": "AraBERTv02",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.29704581103462413,
+              "train_s": 51.91319624998141,
+              "test_s": 21.18782074993942,
+              "seconds": 73.10101699992083,
+              "worker_start": 541604.655852125,
+              "worker_end": 541677.756878208,
+              "repeat": 2,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 7,
+              "cfg": {
+                "model": "AraBERTv02",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.4009812520797771,
+              "train_s": 51.098798000020906,
+              "test_s": 21.185560459038243,
+              "seconds": 72.28435845905915,
+              "worker_start": 541682.244715458,
+              "worker_end": 541754.529082958,
+              "repeat": 2,
+              "train_fraction": 0.1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n_configs": 8,
+      "train_fraction": 0.1,
+      "workers": 2,
+      "mean_parallel_s": 375.4,
+      "std_parallel_s": 0.96,
+      "runs": [
+        {
+          "n_configs": 8,
+          "train_fraction": 0.1,
+          "workers": 2,
+          "repeat": 1,
+          "parallel_s": 376.36,
+          "sum_config_train_test_s": 747.43,
+          "wave_times_s": [
+            96.03,
+            97.11,
+            89.23,
+            93.99
+          ],
+          "per_config": [
+            {
+              "config_index": 0,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7008837665427803,
+              "train_s": 67.11692062509246,
+              "test_s": 28.91286645794753,
+              "seconds": 96.02978708303999,
+              "worker_start": 541759.39145125,
+              "worker_end": 541855.42125075,
+              "repeat": 1,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 1,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7788178918412014,
+              "train_s": 68.89543433394283,
+              "test_s": 26.981665374943987,
+              "seconds": 95.87709970888682,
+              "worker_start": 541759.391452666,
+              "worker_end": 541855.268567541,
+              "repeat": 1,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 2,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.7012384170172327,
+              "train_s": 70.22584358300082,
+              "test_s": 26.881442832993343,
+              "seconds": 97.10728641599417,
+              "worker_start": 541861.920288583,
+              "worker_end": 541959.0275835,
+              "repeat": 1,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 3,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.7745242582471623,
+              "train_s": 69.05865824990906,
+              "test_s": 25.756587916985154,
+              "seconds": 94.81524616689421,
+              "worker_start": 541861.920287125,
+              "worker_end": 541956.735542125,
+              "repeat": 1,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 4,
+              "cfg": {
+                "model": "MARBERT",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7754479134209591,
+              "train_s": 62.22190670808777,
+              "test_s": 25.404718499979936,
+              "seconds": 87.62662520806771,
+              "worker_start": 541964.084049125,
+              "worker_end": 542051.710685041,
+              "repeat": 1,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 5,
+              "cfg": {
+                "model": "MARBERT",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.8711244426678483,
+              "train_s": 65.06387675006408,
+              "test_s": 24.165442417026497,
+              "seconds": 89.22931916709058,
+              "worker_start": 541964.084059041,
+              "worker_end": 542053.313402125,
+              "repeat": 1,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 6,
+              "cfg": {
+                "model": "AraBERTv02",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.29704581103462413,
+              "train_s": 68.50369550008327,
+              "test_s": 25.48831287503708,
+              "seconds": 93.99200837512035,
+              "worker_start": 542058.236032708,
+              "worker_end": 542152.228061958,
+              "repeat": 1,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 7,
+              "cfg": {
+                "model": "AraBERTv02",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.4009812520797771,
+              "train_s": 66.60927324998192,
+              "test_s": 26.14754425000865,
+              "seconds": 92.75681749999058,
+              "worker_start": 542058.250413708,
+              "worker_end": 542151.007242916,
+              "repeat": 1,
+              "train_fraction": 0.1
+            }
+          ]
+        },
+        {
+          "n_configs": 8,
+          "train_fraction": 0.1,
+          "workers": 2,
+          "repeat": 2,
+          "parallel_s": 374.44,
+          "sum_config_train_test_s": 744.28,
+          "wave_times_s": [
+            94.66,
+            96.23,
+            89.1,
+            94.46
+          ],
+          "per_config": [
+            {
+              "config_index": 0,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7008837665427803,
+              "train_s": 65.89394533308223,
+              "test_s": 28.76278975000605,
+              "seconds": 94.65673508308828,
+              "worker_start": 542157.111232583,
+              "worker_end": 542251.767976791,
+              "repeat": 2,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 1,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7788178918412014,
+              "train_s": 67.46051833301317,
+              "test_s": 26.791735999984667,
+              "seconds": 94.25225433299784,
+              "worker_start": 542157.11126575,
+              "worker_end": 542251.363531916,
+              "repeat": 2,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 2,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.7012384170172327,
+              "train_s": 68.18577158392873,
+              "test_s": 25.907349666929804,
+              "seconds": 94.09312125085853,
+              "worker_start": 542256.681565416,
+              "worker_end": 542350.774696708,
+              "repeat": 2,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 3,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.7745242582471623,
+              "train_s": 69.54416308400687,
+              "test_s": 26.68725870794151,
+              "seconds": 96.23142179194838,
+              "worker_start": 542256.681536166,
+              "worker_end": 542352.912971,
+              "repeat": 2,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 4,
+              "cfg": {
+                "model": "MARBERT",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7754479134209591,
+              "train_s": 62.21088495803997,
+              "test_s": 25.238209416973405,
+              "seconds": 87.44909437501337,
+              "worker_start": 542358.063543875,
+              "worker_end": 542445.512653,
+              "repeat": 2,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 5,
+              "cfg": {
+                "model": "MARBERT",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.8711244426678483,
+              "train_s": 64.83488633402158,
+              "test_s": 24.264128915965557,
+              "seconds": 89.09901524998713,
+              "worker_start": 542358.063547666,
+              "worker_end": 542447.162581333,
+              "repeat": 2,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 6,
+              "cfg": {
+                "model": "AraBERTv02",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.29704581103462413,
+              "train_s": 68.85694804100785,
+              "test_s": 25.59821795800235,
+              "seconds": 94.4551659990102,
+              "worker_start": 542452.2158295,
+              "worker_end": 542546.671009208,
+              "repeat": 2,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 7,
+              "cfg": {
+                "model": "AraBERTv02",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.4009812520797771,
+              "train_s": 66.4392898340011,
+              "test_s": 27.599107082933187,
+              "seconds": 94.03839691693429,
+              "worker_start": 542452.215829291,
+              "worker_end": 542546.25424075,
+              "repeat": 2,
+              "train_fraction": 0.1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n_configs": 8,
+      "train_fraction": 0.1,
+      "workers": 4,
+      "mean_parallel_s": 297.19,
+      "std_parallel_s": 3.37,
+      "runs": [
+        {
+          "n_configs": 8,
+          "train_fraction": 0.1,
+          "workers": 4,
+          "repeat": 1,
+          "parallel_s": 293.83,
+          "sum_config_train_test_s": 1147.86,
+          "wave_times_s": [
+            143.93,
+            149.9
+          ],
+          "per_config": [
+            {
+              "config_index": 0,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7008837665427803,
+              "train_s": 102.06472599995323,
+              "test_s": 33.509583833045326,
+              "seconds": 135.57430983299855,
+              "worker_start": 542551.818838875,
+              "worker_end": 542687.393165208,
+              "repeat": 1,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 1,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7788178918412014,
+              "train_s": 107.15903858304955,
+              "test_s": 35.86538083397318,
+              "seconds": 143.02441941702273,
+              "worker_start": 542551.818747708,
+              "worker_end": 542694.843206875,
+              "repeat": 1,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 2,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.7012384170172327,
+              "train_s": 108.7170764170587,
+              "test_s": 35.21255408297293,
+              "seconds": 143.92963050003164,
+              "worker_start": 542551.818495833,
+              "worker_end": 542695.748148708,
+              "repeat": 1,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 3,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.7745242582471623,
+              "train_s": 108.50951499992516,
+              "test_s": 35.20081308402587,
+              "seconds": 143.71032808395103,
+              "worker_start": 542551.820220791,
+              "worker_end": 542695.5308165,
+              "repeat": 1,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 4,
+              "cfg": {
+                "model": "MARBERT",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7754479134209591,
+              "train_s": 116.05318679090124,
+              "test_s": 31.827850708039477,
+              "seconds": 147.8810374989407,
+              "worker_start": 542701.466620875,
+              "worker_end": 542849.347690333,
+              "repeat": 1,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 5,
+              "cfg": {
+                "model": "MARBERT",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.8711244426678483,
+              "train_s": 118.46274929202627,
+              "test_s": 31.166895875008777,
+              "seconds": 149.62964516703505,
+              "worker_start": 542701.466620958,
+              "worker_end": 542851.096314333,
+              "repeat": 1,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 6,
+              "cfg": {
+                "model": "AraBERTv02",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.29704581103462413,
+              "train_s": 108.16006445803214,
+              "test_s": 26.658254999900237,
+              "seconds": 134.81831945793238,
+              "worker_start": 542701.195206875,
+              "worker_end": 542836.01355875,
+              "repeat": 1,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 7,
+              "cfg": {
+                "model": "AraBERTv02",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.4009812520797771,
+              "train_s": 117.75626958301291,
+              "test_s": 31.53531412500888,
+              "seconds": 149.2915837080218,
+              "worker_start": 542701.195219708,
+              "worker_end": 542850.486827458,
+              "repeat": 1,
+              "train_fraction": 0.1
+            }
+          ]
+        },
+        {
+          "n_configs": 8,
+          "train_fraction": 0.1,
+          "workers": 4,
+          "repeat": 2,
+          "parallel_s": 300.56,
+          "sum_config_train_test_s": 1176.19,
+          "wave_times_s": [
+            148.97,
+            151.58
+          ],
+          "per_config": [
+            {
+              "config_index": 0,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7008837665427803,
+              "train_s": 112.65391312493011,
+              "test_s": 35.74946141592227,
+              "seconds": 148.40337454085238,
+              "worker_start": 542856.80002125,
+              "worker_end": 543005.203424416,
+              "repeat": 2,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 1,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7788178918412014,
+              "train_s": 112.6721477919491,
+              "test_s": 36.30198812496383,
+              "seconds": 148.97413591691293,
+              "worker_start": 542856.800026208,
+              "worker_end": 543005.77418675,
+              "repeat": 2,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 2,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 2e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.7012384170172327,
+              "train_s": 106.62795708293561,
+              "test_s": 33.19519870902877,
+              "seconds": 139.82315579196438,
+              "worker_start": 542856.8000435,
+              "worker_end": 542996.623222791,
+              "repeat": 2,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 3,
+              "cfg": {
+                "model": "CAMeLBERT-mix",
+                "lr": 3e-05,
+                "batch_size": 32
+              },
+              "macro_f1": 0.7745242582471623,
+              "train_s": 110.80190329090692,
+              "test_s": 35.04408358305227,
+              "seconds": 145.8459868739592,
+              "worker_start": 542856.80002325,
+              "worker_end": 543002.646031958,
+              "repeat": 2,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 4,
+              "cfg": {
+                "model": "MARBERT",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.7754479134209591,
+              "train_s": 118.94886091595981,
+              "test_s": 32.32921441597864,
+              "seconds": 151.27807533193845,
+              "worker_start": 543011.35345375,
+              "worker_end": 543162.631557916,
+              "repeat": 2,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 5,
+              "cfg": {
+                "model": "MARBERT",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.8711244426678483,
+              "train_s": 119.33325591601897,
+              "test_s": 32.0018825000152,
+              "seconds": 151.33513841603417,
+              "worker_start": 543011.35433725,
+              "worker_end": 543162.689517875,
+              "repeat": 2,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 6,
+              "cfg": {
+                "model": "AraBERTv02",
+                "lr": 2e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.29704581103462413,
+              "train_s": 113.53702862502541,
+              "test_s": 31.82701433391776,
+              "seconds": 145.36404295894317,
+              "worker_start": 543011.106613625,
+              "worker_end": 543156.470808666,
+              "repeat": 2,
+              "train_fraction": 0.1
+            },
+            {
+              "config_index": 7,
+              "cfg": {
+                "model": "AraBERTv02",
+                "lr": 3e-05,
+                "batch_size": 16
+              },
+              "macro_f1": 0.4009812520797771,
+              "train_s": 110.44783425005153,
+              "test_s": 34.718038207967766,
+              "seconds": 145.1658724580193,
+              "worker_start": 543011.106587083,
+              "worker_end": 543156.272478458,
+              "repeat": 2,
+              "train_fraction": 0.1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
